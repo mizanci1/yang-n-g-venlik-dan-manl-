@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mizanci1.github.io/yang-n-g-venlik-dan-manl-/sitemap.xml
